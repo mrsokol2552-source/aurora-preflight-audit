@@ -1,0 +1,202 @@
+{
+  "format": "aurora-public-manifest-1",
+  "checkpoint": {
+    "game_date": "2188-04-01",
+    "operation": "OPS-2188-04-01-09",
+    "rules": "CONSOL-1.0",
+    "time_paused": true
+  },
+  "source_commit": "d891ae22c7a6621f70b83a0c584271c64f4c5492",
+  "source_export": "exports/chatgpt-campaign/preflight-2188-04-01/",
+  "hash_scope": "SHA-256 of exact public file bytes. No private-source hashes here.",
+  "manifest_file": {
+    "path": "PUBLIC-MANIFEST.json",
+    "status": "derived_representation",
+    "origin": "public release files and private export inventory",
+    "verification": "This manifest authenticates the other files. Verify its own exact bytes through the Git commit tree."
+  },
+  "files": [
+    {
+      "path": "CHRONICLE.md",
+      "status": "sanitized_copy",
+      "origin": "checkpoint-export/CHRONICLE.md",
+      "bytes": 531569,
+      "sha256": "5a87314de680b9431f36994d381c47fed0454ae9da2055fed50328123fd67958"
+    },
+    {
+      "path": "MODULES.md",
+      "status": "sanitized_copy",
+      "origin": "checkpoint-export/MODULES.md",
+      "bytes": 127613,
+      "sha256": "7d674095bc51dfd19ac19090ad0c9af090a8ea9f140fb5a58d4b42666b40054c"
+    },
+    {
+      "path": "README.md",
+      "status": "derived_representation",
+      "origin": "checkpoint-export/README.md and local validation",
+      "bytes": 8893,
+      "sha256": "30f3abe3c1e55b7eb76bf87053359eedb561d157b3e0db9e3842d33767dee256"
+    },
+    {
+      "path": "RULES.md",
+      "status": "sanitized_copy",
+      "origin": "checkpoint-export/RULES.md",
+      "bytes": 230575,
+      "sha256": "820b6ad7240fbc9c9c03a6b5cbd95012960ca122821d8dbe687fe6eb0fa75fa9"
+    },
+    {
+      "path": "SANITIZATION-MANIFEST.md",
+      "status": "derived_representation",
+      "origin": "public export redaction and verification record",
+      "bytes": 10269,
+      "sha256": "54390aacb6726cc6e806ebcd59e4261fdb8c9a5eda25c27491c1113a993a67b0"
+    },
+    {
+      "path": "STATE.md",
+      "status": "sanitized_copy",
+      "origin": "checkpoint-export/STATE.md",
+      "bytes": 526381,
+      "sha256": "c9b828dd0b012ef6e2625e87be94f14ef9a0c26738f5b23ba267a14f8f30de7e"
+    },
+    {
+      "path": "VIS.md",
+      "status": "original",
+      "origin": "checkpoint-export/VIS.md",
+      "bytes": 7148,
+      "sha256": "5a5d7fb0f96da0a5062cf20d2c59914ff943119ae9ce41623c5409a4d83eb268"
+    },
+    {
+      "path": "decoded/AGENDA.json",
+      "status": "derived_representation",
+      "origin": "checkpoint-export/decoded/AGENDA.json",
+      "bytes": 446653,
+      "sha256": "d88f8850f23b27c081f9a2a39924e52c80c50a1b7cfd806ac55efb494e0c88dd"
+    },
+    {
+      "path": "decoded/REFEREE.json",
+      "status": "synthetic_fixture",
+      "origin": "checkpoint-export/decoded/REFEREE.json",
+      "bytes": 40056,
+      "sha256": "507641be782b72cd322d2a7eeb27322de2010037b43ac97bf56c3f31e234a8a1"
+    },
+    {
+      "path": "decoded/WORLD.json",
+      "status": "derived_representation",
+      "origin": "checkpoint-export/decoded/WORLD.json",
+      "bytes": 543017,
+      "sha256": "2ff28a3b00cadc2e1d945266fbfc8df4d65cb339fd9dabe4b8bb78a565779378"
+    },
+    {
+      "path": "fixtures/CALIBRATION-II.md",
+      "status": "sanitized_copy",
+      "origin": "checkpoint-export/fixtures/CALIBRATION-II.md",
+      "bytes": 221649,
+      "sha256": "00bb9f54eba2b758b7fed70ac5e95bcf58df4c426963e2036863032232b96f88"
+    },
+    {
+      "path": "fixtures/DEC-REGRESSION-CHRONICLE.md",
+      "status": "sanitized_copy",
+      "origin": "checkpoint-export/fixtures/DEC-REGRESSION-CHRONICLE.md",
+      "bytes": 33771,
+      "sha256": "5630d50d371a8fca8867e44c89baa126c3fd391b0f2bec6d05ab7fe61155f52c"
+    },
+    {
+      "path": "fixtures/DEC-SCRATCH-STATE.md",
+      "status": "sanitized_copy",
+      "origin": "checkpoint-export/fixtures/DEC-SCRATCH-STATE.md",
+      "bytes": 3843,
+      "sha256": "4e0ae75acf00eeea435c72d1e5f19ea6b5ca9652530f2d56c2cc0a805529384b"
+    },
+    {
+      "path": "fixtures/ECON-Q3.1-INPUT.md",
+      "status": "sanitized_copy",
+      "origin": "checkpoint-export/fixtures/ECON-Q3.1-INPUT.md",
+      "bytes": 71180,
+      "sha256": "ccf7ac48f2c61dc6c12192e6ce17f981e71ce9c738bc0f998db8a829b17d2575"
+    },
+    {
+      "path": "fixtures/PRE-COND-MODULES.md",
+      "status": "sanitized_copy",
+      "origin": "checkpoint-export/fixtures/PRE-COND-MODULES.md",
+      "bytes": 127400,
+      "sha256": "2cd1e8508091f5c336c418fe27bd62043faed9d6a5d2aecb4b4f9fc86a908dc5"
+    },
+    {
+      "path": "fixtures/PRE-COND-STATE.md",
+      "status": "sanitized_copy",
+      "origin": "checkpoint-export/fixtures/PRE-COND-STATE.md",
+      "bytes": 743369,
+      "sha256": "e0b4bc2790f2ed83b17ce991192a822900c2c083bfe2c3bbdb94b5987a77ecf3"
+    },
+    {
+      "path": "fixtures/PRE-NUM-STATE.md",
+      "status": "sanitized_copy",
+      "origin": "checkpoint-export/fixtures/PRE-NUM-STATE.md",
+      "bytes": 752706,
+      "sha256": "c82632350eeb07fef95343403d12cf46a183b5a295f21288c2215ef838094d30"
+    },
+    {
+      "path": "history/PREVIOUS-AUDIT.md",
+      "status": "sanitized_copy",
+      "origin": "checkpoint-export/history/PREVIOUS-AUDIT.md",
+      "bytes": 54689,
+      "sha256": "22eca45ffd975ac5bb97f6218a21489efa18b9f842683ab8531e6c740f982f09"
+    },
+    {
+      "path": "history/RULES-PRE-CONSOL.md",
+      "status": "sanitized_copy",
+      "origin": "checkpoint-export/history/RULES-PRE-CONSOL.md",
+      "bytes": 248994,
+      "sha256": "47e3e4e1497dc74f15a6a4346e24c202c3a64af8460e8de111017d0b931e58df"
+    },
+    {
+      "path": "modules/01-econ-exec-cond-num.js",
+      "status": "original",
+      "origin": "checkpoint-export/modules/01-econ-exec-cond-num.js",
+      "bytes": 40931,
+      "sha256": "ff6a89b2899ae26943b695729b8ad62ed3290ea4bc9d0bbfa96638bad66fb325"
+    },
+    {
+      "path": "modules/02-ctx.js",
+      "status": "original",
+      "origin": "checkpoint-export/modules/02-ctx.js",
+      "bytes": 4426,
+      "sha256": "4e58726ce7da95a1282cb00f9302b9e690ee2023fff59eb623f43951cff4c5d5"
+    },
+    {
+      "path": "modules/03-dec.js",
+      "status": "original",
+      "origin": "checkpoint-export/modules/03-dec.js",
+      "bytes": 34758,
+      "sha256": "2edb53796ec8aa2caa97278e34e50396e1557b43e01e92d858bb4f1f3306de20"
+    },
+    {
+      "path": "modules/04-guard.js",
+      "status": "original",
+      "origin": "checkpoint-export/modules/04-guard.js",
+      "bytes": 11301,
+      "sha256": "33f2b7d4a48898576219cc0cc61163944782f99f6850622463a2189c156cf40e"
+    },
+    {
+      "path": "modules/05-actor.js",
+      "status": "original",
+      "origin": "checkpoint-export/modules/05-actor.js",
+      "bytes": 12549,
+      "sha256": "bf990cf827164c7fdc83bc5c88a89a37897275fa2b5fe0f789ac9d652c90ef97"
+    },
+    {
+      "path": "modules/06-domain.js",
+      "status": "original",
+      "origin": "checkpoint-export/modules/06-domain.js",
+      "bytes": 14337,
+      "sha256": "a47af877aef5f3244272c54d2ee00e44b5f2020a10c2e263f189e2b938ec7835"
+    },
+    {
+      "path": "tools/verify.mjs",
+      "status": "derived_representation",
+      "origin": "autonomous audit verifier written for this release",
+      "bytes": 10385,
+      "sha256": "af2e3a8c343ba962681bf86f57197a8ecb4bcb60781bc92a947fdb01ae11b71a"
+    }
+  ]
+}

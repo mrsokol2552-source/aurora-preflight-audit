@@ -1,0 +1,1337 @@
+{
+  "schema_version": 1,
+  "threads": [],
+  "actor_policy": {
+    "version": "ACTOR-1.0",
+    "initialized_at": "2188-04-01",
+    "operation_id": "OPS-2188-04-01-07",
+    "profiles": {
+      "state:Aurora": {
+        "id": "state:Aurora",
+        "label": "Федерация Аврора / правительство",
+        "kind": "state",
+        "control": "player_government",
+        "identity_refs": [
+          {
+            "domain": "world",
+            "path": [
+              "campaign"
+            ]
+          },
+          {
+            "domain": "account",
+            "id": "Aurora",
+            "path": [
+              "id"
+            ]
+          }
+        ],
+        "objectives": [
+          {
+            "id": "audit-objective-1",
+            "statement": "[Синтетические данные аудита] 1",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "world",
+                "path": [
+                  "campaign"
+                ]
+              },
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          },
+          {
+            "id": "audit-objective-2",
+            "statement": "[Синтетические данные аудита] 2",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "agenda",
+                "id": "haumea-shipyard"
+              }
+            ]
+          },
+          {
+            "id": "audit-objective-3",
+            "statement": "[Синтетические данные аудита] 3",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "program",
+                "id": "pluto_investment"
+              },
+              {
+                "domain": "program",
+                "id": "parity"
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "statement": "[Синтетические данные аудита] 1",
+            "basis": [
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              },
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          }
+        ],
+        "capability_refs": [
+          {
+            "domain": "world",
+            "path": [
+              "campaign"
+            ]
+          },
+          {
+            "domain": "account",
+            "id": "Earth"
+          },
+          {
+            "domain": "world",
+            "path": [
+              "campaign"
+            ]
+          }
+        ],
+        "project_refs": [
+          {
+            "domain": "program",
+            "id": "pluto_investment"
+          },
+          {
+            "domain": "program",
+            "id": "parity"
+          },
+          {
+            "domain": "program",
+            "id": "transport_impulse"
+          }
+        ],
+        "review_triggers": [
+          "[Синтетические данные аудита] 1",
+          "[Синтетические данные аудита] 2",
+          "[Синтетические данные аудита] 3",
+          "[Синтетические данные аудита] 4"
+        ],
+        "strategy": null,
+        "beliefs": null,
+        "unknowns": [
+          "[Синтетические данные аудита] 1"
+        ],
+        "status": "synthetic_audit_profile",
+        "visibility": "gm_only"
+      },
+      "state:Earth": {
+        "id": "state:Earth",
+        "label": "Земля",
+        "kind": "state",
+        "control": "independent",
+        "identity_refs": [
+          {
+            "domain": "foreign",
+            "id": "Earth"
+          },
+          {
+            "domain": "account",
+            "id": "Earth",
+            "path": [
+              "id"
+            ]
+          }
+        ],
+        "objectives": [
+          {
+            "id": "audit-objective-1",
+            "statement": "[Синтетические данные аудита] 1",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "foreign",
+                "id": "Earth"
+              }
+            ]
+          },
+          {
+            "id": "audit-objective-2",
+            "statement": "[Синтетические данные аудита] 2",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "foreign",
+                "id": "Earth"
+              },
+              {
+                "domain": "program",
+                "id": "parity"
+              }
+            ]
+          },
+          {
+            "id": "audit-objective-3",
+            "statement": "[Синтетические данные аудита] 3",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "foreign",
+                "id": "Earth"
+              },
+              {
+                "domain": "account",
+                "id": "Earth"
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "statement": "[Синтетические данные аудита] 1",
+            "basis": [
+              {
+                "domain": "agenda",
+                "id": "haumea-shipyard"
+              }
+            ]
+          },
+          {
+            "statement": "[Синтетические данные аудита] 2",
+            "basis": [
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              },
+              {
+                "domain": "account",
+                "id": "Earth",
+                "path": [
+                  "id"
+                ]
+              }
+            ]
+          }
+        ],
+        "capability_refs": [
+          {
+            "domain": "account",
+            "id": "Aurora"
+          },
+          {
+            "domain": "account",
+            "id": "Earth",
+            "path": [
+              "id"
+            ]
+          }
+        ],
+        "project_refs": [
+          {
+            "domain": "program",
+            "id": "pluto_investment"
+          },
+          {
+            "domain": "agenda",
+            "id": "transport-impulse"
+          }
+        ],
+        "review_triggers": [
+          "[Синтетические данные аудита] 1",
+          "[Синтетические данные аудита] 2",
+          "[Синтетические данные аудита] 3",
+          "[Синтетические данные аудита] 4",
+          "[Синтетические данные аудита] 5",
+          "[Синтетические данные аудита] 6"
+        ],
+        "strategy": null,
+        "beliefs": null,
+        "unknowns": [
+          "[Синтетические данные аудита] 1"
+        ],
+        "status": "synthetic_audit_profile",
+        "visibility": "gm_only"
+      },
+      "state:Mars": {
+        "id": "state:Mars",
+        "label": "Марс",
+        "kind": "state",
+        "control": "independent",
+        "identity_refs": [
+          {
+            "domain": "foreign",
+            "id": "Mars"
+          },
+          {
+            "domain": "account",
+            "id": "Mars",
+            "path": [
+              "id"
+            ]
+          }
+        ],
+        "objectives": [
+          {
+            "id": "audit-objective-1",
+            "statement": "[Синтетические данные аудита] 1",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "foreign",
+                "id": "Mars"
+              }
+            ]
+          },
+          {
+            "id": "audit-objective-2",
+            "statement": "[Синтетические данные аудита] 2",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "foreign",
+                "id": "Mars"
+              },
+              {
+                "domain": "agenda",
+                "id": "transport-impulse"
+              }
+            ]
+          },
+          {
+            "id": "audit-objective-3",
+            "statement": "[Синтетические данные аудита] 3",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              },
+              {
+                "domain": "account",
+                "id": "Mars",
+                "path": [
+                  "id"
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "statement": "[Синтетические данные аудита] 1",
+            "basis": [
+              {
+                "domain": "foreign",
+                "id": "Mars"
+              },
+              {
+                "domain": "account",
+                "id": "Mars",
+                "path": [
+                  "id"
+                ]
+              }
+            ]
+          },
+          {
+            "statement": "[Синтетические данные аудита] 2",
+            "basis": [
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          }
+        ],
+        "capability_refs": [
+          {
+            "domain": "account",
+            "id": "Aurora"
+          },
+          {
+            "domain": "account",
+            "id": "Mars",
+            "path": [
+              "id"
+            ]
+          }
+        ],
+        "project_refs": [
+          {
+            "domain": "agenda",
+            "id": "haumea-shipyard"
+          }
+        ],
+        "review_triggers": [
+          "[Синтетические данные аудита] 1",
+          "[Синтетические данные аудита] 2",
+          "[Синтетические данные аудита] 3",
+          "[Синтетические данные аудита] 4",
+          "[Синтетические данные аудита] 5"
+        ],
+        "strategy": null,
+        "beliefs": null,
+        "unknowns": [
+          "[Синтетические данные аудита] 1"
+        ],
+        "status": "synthetic_audit_profile",
+        "visibility": "gm_only"
+      },
+      "state:Consortium": {
+        "id": "state:Consortium",
+        "label": "Консорциум",
+        "kind": "state",
+        "control": "independent",
+        "identity_refs": [
+          {
+            "domain": "foreign",
+            "id": "Consortium"
+          },
+          {
+            "domain": "account",
+            "id": "Consortium",
+            "path": [
+              "id"
+            ]
+          }
+        ],
+        "objectives": [
+          {
+            "id": "audit-objective-1",
+            "statement": "[Синтетические данные аудита] 1",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "foreign",
+                "id": "Consortium"
+              },
+              {
+                "domain": "account",
+                "id": "Consortium",
+                "path": [
+                  "id"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "audit-objective-2",
+            "statement": "[Синтетические данные аудита] 2",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "foreign",
+                "id": "Consortium"
+              },
+              {
+                "domain": "account",
+                "id": "Earth"
+              }
+            ]
+          },
+          {
+            "id": "audit-objective-3",
+            "statement": "[Синтетические данные аудита] 3",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "foreign",
+                "id": "Consortium"
+              },
+              {
+                "domain": "agenda",
+                "id": "transport-impulse"
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "statement": "[Синтетические данные аудита] 1",
+            "basis": [
+              {
+                "domain": "foreign",
+                "id": "Consortium"
+              },
+              {
+                "domain": "account",
+                "id": "Consortium",
+                "path": [
+                  "id"
+                ]
+              },
+              {
+                "domain": "agenda",
+                "id": "defence-audit"
+              }
+            ]
+          }
+        ],
+        "capability_refs": [
+          {
+            "domain": "account",
+            "id": "Aurora"
+          },
+          {
+            "domain": "account",
+            "id": "Consortium",
+            "path": [
+              "id"
+            ]
+          },
+          {
+            "domain": "foreign",
+            "id": "Consortium"
+          }
+        ],
+        "project_refs": [
+          {
+            "domain": "agenda",
+            "id": "haumea-shipyard"
+          }
+        ],
+        "review_triggers": [
+          "[Синтетические данные аудита] 1",
+          "[Синтетические данные аудита] 2",
+          "[Синтетические данные аудита] 3",
+          "[Синтетические данные аудита] 4",
+          "[Синтетические данные аудита] 5"
+        ],
+        "strategy": null,
+        "beliefs": null,
+        "unknowns": [
+          "[Синтетические данные аудита] 1"
+        ],
+        "status": "synthetic_audit_profile",
+        "visibility": "gm_only"
+      },
+      "state:Pluto": {
+        "id": "state:Pluto",
+        "label": "Плутон",
+        "kind": "state",
+        "control": "independent",
+        "identity_refs": [
+          {
+            "domain": "foreign",
+            "id": "Pluto"
+          },
+          {
+            "domain": "account",
+            "id": "Pluto",
+            "path": [
+              "id"
+            ]
+          }
+        ],
+        "objectives": [
+          {
+            "id": "audit-objective-1",
+            "statement": "[Синтетические данные аудита] 1",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "foreign",
+                "id": "Pluto"
+              }
+            ]
+          },
+          {
+            "id": "audit-objective-2",
+            "statement": "[Синтетические данные аудита] 2",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "program",
+                "id": "pluto_investment"
+              },
+              {
+                "domain": "account",
+                "id": "Pluto",
+                "path": [
+                  "id"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "audit-objective-3",
+            "statement": "[Синтетические данные аудита] 3",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "foreign",
+                "id": "Pluto"
+              },
+              {
+                "domain": "agenda",
+                "id": "transport-impulse"
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "statement": "[Синтетические данные аудита] 1",
+            "basis": [
+              {
+                "domain": "foreign",
+                "id": "Pluto"
+              },
+              {
+                "domain": "program",
+                "id": "parity"
+              }
+            ]
+          }
+        ],
+        "capability_refs": [
+          {
+            "domain": "account",
+            "id": "Aurora"
+          },
+          {
+            "domain": "account",
+            "id": "Pluto",
+            "path": [
+              "id"
+            ]
+          }
+        ],
+        "project_refs": [
+          {
+            "domain": "agenda",
+            "id": "haumea-shipyard"
+          },
+          {
+            "domain": "program",
+            "id": "parity"
+          }
+        ],
+        "review_triggers": [
+          "[Синтетические данные аудита] 1",
+          "[Синтетические данные аудита] 2",
+          "[Синтетические данные аудита] 3",
+          "[Синтетические данные аудита] 4",
+          "[Синтетические данные аудита] 5"
+        ],
+        "strategy": null,
+        "beliefs": null,
+        "unknowns": [
+          "[Синтетические данные аудита] 1"
+        ],
+        "status": "synthetic_audit_profile",
+        "visibility": "gm_only"
+      },
+      "party:public-development": {
+        "id": "party:public-development",
+        "label": "Союз общественного развития",
+        "kind": "party",
+        "control": "independent",
+        "identity_refs": [
+          {
+            "domain": "party",
+            "id": "Союз общественного развития"
+          }
+        ],
+        "objectives": [
+          {
+            "id": "audit-objective-1",
+            "statement": "[Синтетические данные аудита] 1",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              },
+              {
+                "domain": "party",
+                "id": "Союз общественного развития"
+              }
+            ]
+          },
+          {
+            "id": "audit-objective-2",
+            "statement": "[Синтетические данные аудита] 2",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              },
+              {
+                "domain": "party",
+                "id": "Союз общественного развития"
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "statement": "[Синтетические данные аудита] 1",
+            "basis": [
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              },
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          }
+        ],
+        "capability_refs": [
+          {
+            "domain": "party",
+            "id": "Союз общественного развития"
+          },
+          {
+            "domain": "party",
+            "id": "Союз общественного развития"
+          },
+          {
+            "domain": "party",
+            "id": "Союз общественного развития"
+          }
+        ],
+        "project_refs": [],
+        "review_triggers": [
+          "[Синтетические данные аудита] 1",
+          "[Синтетические данные аудита] 2",
+          "[Синтетические данные аудита] 3",
+          "[Синтетические данные аудита] 4",
+          "[Синтетические данные аудита] 5"
+        ],
+        "strategy": null,
+        "beliefs": null,
+        "unknowns": [
+          "[Синтетические данные аудита] 1"
+        ],
+        "status": "synthetic_audit_profile",
+        "visibility": "gm_only"
+      },
+      "party:technocratic": {
+        "id": "party:technocratic",
+        "label": "Технократический союз",
+        "kind": "party",
+        "control": "independent",
+        "identity_refs": [
+          {
+            "domain": "party",
+            "id": "Технократический союз"
+          }
+        ],
+        "objectives": [
+          {
+            "id": "audit-objective-1",
+            "statement": "[Синтетические данные аудита] 1",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              },
+              {
+                "domain": "party",
+                "id": "Технократический союз"
+              }
+            ]
+          },
+          {
+            "id": "audit-objective-2",
+            "statement": "[Синтетические данные аудита] 2",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              },
+              {
+                "domain": "party",
+                "id": "Технократический союз"
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "statement": "[Синтетические данные аудита] 1",
+            "basis": [
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              },
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          }
+        ],
+        "capability_refs": [
+          {
+            "domain": "party",
+            "id": "Технократический союз"
+          },
+          {
+            "domain": "party",
+            "id": "Технократический союз"
+          },
+          {
+            "domain": "party",
+            "id": "Технократический союз"
+          }
+        ],
+        "project_refs": [],
+        "review_triggers": [
+          "[Синтетические данные аудита] 1",
+          "[Синтетические данные аудита] 2",
+          "[Синтетические данные аудита] 3",
+          "[Синтетические данные аудита] 4",
+          "[Синтетические данные аудита] 5"
+        ],
+        "strategy": null,
+        "beliefs": null,
+        "unknowns": [
+          "[Синтетические данные аудита] 1"
+        ],
+        "status": "synthetic_audit_profile",
+        "visibility": "gm_only"
+      },
+      "party:industrial-liberal": {
+        "id": "party:industrial-liberal",
+        "label": "Либерально-промышленный блок",
+        "kind": "party",
+        "control": "independent",
+        "identity_refs": [
+          {
+            "domain": "party",
+            "id": "Либерально-промышленный блок"
+          }
+        ],
+        "objectives": [
+          {
+            "id": "audit-objective-1",
+            "statement": "[Синтетические данные аудита] 1",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              },
+              {
+                "domain": "party",
+                "id": "Либерально-промышленный блок"
+              }
+            ]
+          },
+          {
+            "id": "audit-objective-2",
+            "statement": "[Синтетические данные аудита] 2",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              },
+              {
+                "domain": "party",
+                "id": "Либерально-промышленный блок"
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "statement": "[Синтетические данные аудита] 1",
+            "basis": [
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              },
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          }
+        ],
+        "capability_refs": [
+          {
+            "domain": "party",
+            "id": "Либерально-промышленный блок"
+          },
+          {
+            "domain": "party",
+            "id": "Либерально-промышленный блок"
+          },
+          {
+            "domain": "party",
+            "id": "Либерально-промышленный блок"
+          }
+        ],
+        "project_refs": [],
+        "review_triggers": [
+          "[Синтетические данные аудита] 1",
+          "[Синтетические данные аудита] 2",
+          "[Синтетические данные аудита] 3",
+          "[Синтетические данные аудита] 4",
+          "[Синтетические данные аудита] 5"
+        ],
+        "strategy": null,
+        "beliefs": null,
+        "unknowns": [
+          "[Синтетические данные аудита] 1"
+        ],
+        "status": "synthetic_audit_profile",
+        "visibility": "gm_only"
+      },
+      "party:colonial-autonomy": {
+        "id": "party:colonial-autonomy",
+        "label": "Партия автономии колоний",
+        "kind": "party",
+        "control": "independent",
+        "identity_refs": [
+          {
+            "domain": "party",
+            "id": "Партия автономии колоний"
+          }
+        ],
+        "objectives": [
+          {
+            "id": "audit-objective-1",
+            "statement": "[Синтетические данные аудита] 1",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              },
+              {
+                "domain": "party",
+                "id": "Партия автономии колоний"
+              }
+            ]
+          },
+          {
+            "id": "audit-objective-2",
+            "statement": "[Синтетические данные аудита] 2",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              },
+              {
+                "domain": "party",
+                "id": "Партия автономии колоний"
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "statement": "[Синтетические данные аудита] 1",
+            "basis": [
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              },
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          }
+        ],
+        "capability_refs": [
+          {
+            "domain": "party",
+            "id": "Партия автономии колоний"
+          },
+          {
+            "domain": "party",
+            "id": "Партия автономии колоний"
+          },
+          {
+            "domain": "party",
+            "id": "Партия автономии колоний"
+          }
+        ],
+        "project_refs": [],
+        "review_triggers": [
+          "[Синтетические данные аудита] 1",
+          "[Синтетические данные аудита] 2",
+          "[Синтетические данные аудита] 3",
+          "[Синтетические данные аудита] 4",
+          "[Синтетические данные аудита] 5"
+        ],
+        "strategy": null,
+        "beliefs": null,
+        "unknowns": [
+          "[Синтетические данные аудита] 1"
+        ],
+        "status": "synthetic_audit_profile",
+        "visibility": "gm_only"
+      },
+      "enterprise:titan": {
+        "id": "enterprise:titan",
+        "label": "Титан",
+        "kind": "enterprise",
+        "control": "independent",
+        "identity_refs": [
+          {
+            "domain": "shipyard",
+            "id": "Титан"
+          }
+        ],
+        "objectives": [
+          {
+            "id": "audit-objective-1",
+            "statement": "[Синтетические данные аудита] 1",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "shipyard",
+                "id": "Титан"
+              },
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          },
+          {
+            "id": "audit-objective-2",
+            "statement": "[Синтетические данные аудита] 2",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "shipyard",
+                "id": "Титан"
+              },
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "statement": "[Синтетические данные аудита] 1",
+            "basis": [
+              {
+                "domain": "shipyard",
+                "id": "Титан"
+              },
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          }
+        ],
+        "capability_refs": [
+          {
+            "domain": "shipyard",
+            "id": "Титан"
+          }
+        ],
+        "project_refs": [],
+        "review_triggers": [
+          "[Синтетические данные аудита] 1",
+          "[Синтетические данные аудита] 2",
+          "[Синтетические данные аудита] 3",
+          "[Синтетические данные аудита] 4",
+          "[Синтетические данные аудита] 5",
+          "[Синтетические данные аудита] 6"
+        ],
+        "strategy": null,
+        "beliefs": null,
+        "unknowns": [
+          "[Синтетические данные аудита] 1"
+        ],
+        "status": "synthetic_audit_profile",
+        "visibility": "gm_only"
+      },
+      "enterprise:prometheus": {
+        "id": "enterprise:prometheus",
+        "label": "Прометей",
+        "kind": "enterprise",
+        "control": "independent",
+        "identity_refs": [
+          {
+            "domain": "shipyard",
+            "id": "Прометей"
+          }
+        ],
+        "objectives": [
+          {
+            "id": "audit-objective-1",
+            "statement": "[Синтетические данные аудита] 1",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "shipyard",
+                "id": "Прометей"
+              },
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          },
+          {
+            "id": "audit-objective-2",
+            "statement": "[Синтетические данные аудита] 2",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "shipyard",
+                "id": "Прометей"
+              },
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "statement": "[Синтетические данные аудита] 1",
+            "basis": [
+              {
+                "domain": "shipyard",
+                "id": "Прометей"
+              },
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          }
+        ],
+        "capability_refs": [
+          {
+            "domain": "shipyard",
+            "id": "Прометей"
+          }
+        ],
+        "project_refs": [],
+        "review_triggers": [
+          "[Синтетические данные аудита] 1",
+          "[Синтетические данные аудита] 2",
+          "[Синтетические данные аудита] 3",
+          "[Синтетические данные аудита] 4",
+          "[Синтетические данные аудита] 5",
+          "[Синтетические данные аудита] 6"
+        ],
+        "strategy": null,
+        "beliefs": null,
+        "unknowns": [
+          "[Синтетические данные аудита] 1"
+        ],
+        "status": "synthetic_audit_profile",
+        "visibility": "gm_only"
+      },
+      "enterprise:hephaestus": {
+        "id": "enterprise:hephaestus",
+        "label": "Гефест",
+        "kind": "enterprise",
+        "control": "independent",
+        "identity_refs": [
+          {
+            "domain": "shipyard",
+            "id": "Гефест"
+          }
+        ],
+        "objectives": [
+          {
+            "id": "audit-objective-1",
+            "statement": "[Синтетические данные аудита] 1",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "shipyard",
+                "id": "Гефест"
+              },
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          },
+          {
+            "id": "audit-objective-2",
+            "statement": "[Синтетические данные аудита] 2",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "shipyard",
+                "id": "Гефест"
+              },
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "statement": "[Синтетические данные аудита] 1",
+            "basis": [
+              {
+                "domain": "shipyard",
+                "id": "Гефест"
+              },
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          }
+        ],
+        "capability_refs": [
+          {
+            "domain": "shipyard",
+            "id": "Гефест"
+          }
+        ],
+        "project_refs": [],
+        "review_triggers": [
+          "[Синтетические данные аудита] 1",
+          "[Синтетические данные аудита] 2",
+          "[Синтетические данные аудита] 3",
+          "[Синтетические данные аудита] 4",
+          "[Синтетические данные аудита] 5",
+          "[Синтетические данные аудита] 6"
+        ],
+        "strategy": null,
+        "beliefs": null,
+        "unknowns": [
+          "[Синтетические данные аудита] 1"
+        ],
+        "status": "synthetic_audit_profile",
+        "visibility": "gm_only"
+      },
+      "enterprise:bastion": {
+        "id": "enterprise:bastion",
+        "label": "Бастион",
+        "kind": "enterprise",
+        "control": "independent",
+        "identity_refs": [
+          {
+            "domain": "shipyard",
+            "id": "Бастион"
+          }
+        ],
+        "objectives": [
+          {
+            "id": "audit-objective-1",
+            "statement": "[Синтетические данные аудита] 1",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "shipyard",
+                "id": "Бастион"
+              },
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          },
+          {
+            "id": "audit-objective-2",
+            "statement": "[Синтетические данные аудита] 2",
+            "epistemic": "working_hypothesis",
+            "basis": [
+              {
+                "domain": "shipyard",
+                "id": "Бастион"
+              },
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "statement": "[Синтетические данные аудита] 1",
+            "basis": [
+              {
+                "domain": "shipyard",
+                "id": "Бастион"
+              },
+              {
+                "domain": "rule",
+                "anchor": "RNG-1.0"
+              }
+            ]
+          }
+        ],
+        "capability_refs": [
+          {
+            "domain": "shipyard",
+            "id": "Бастион"
+          }
+        ],
+        "project_refs": [],
+        "review_triggers": [
+          "[Синтетические данные аудита] 1",
+          "[Синтетические данные аудита] 2",
+          "[Синтетические данные аудита] 3",
+          "[Синтетические данные аудита] 4",
+          "[Синтетические данные аудита] 5",
+          "[Синтетические данные аудита] 6"
+        ],
+        "strategy": null,
+        "beliefs": null,
+        "unknowns": [
+          "[Синтетические данные аудита] 1"
+        ],
+        "status": "synthetic_audit_profile",
+        "visibility": "gm_only"
+      }
+    },
+    "observer_groups": {
+      "independents": {
+        "label": "Независимые депутаты",
+        "identity_ref": {
+          "domain": "party",
+          "id": "Независимые"
+        },
+        "decision_actor": false,
+        "rule": "18 депутатов не единая фракция; позиции определять раздельно или обоснованными группами по конкретному вопросу, без выдуманной дисциплины."
+      },
+      "unidentified_organizations": {
+        "decision_actor": false,
+        "rule": "Профсоюзы, ассоциации, банки, СМИ, местные администрации и частные претенденты выделяются по фактической значимости, установленной идентичности и данным; не считать категорию единым действующим лицом."
+      }
+    },
+    "last_reviews": {},
+    "policy": "Internal model assumptions and evidence only. Profiles are not statements of actual current strategy. No numeric preference weights, fabricated ratings, forecasts or mandatory events. Actor knowledge is explicitly scoped."
+  },
+  "rng": {
+    "version": "RNG-1.0",
+    "algorithm": "SHA256-UTF16LE-52/rejection-v1",
+    "seed": "aurora-public-audit-rng-v1",
+    "seed_ref": "AUDIT-RNG-1",
+    "initialized_at": "2188-04-01",
+    "draws": [],
+    "status": "available_for_formally_authorized_draws_only",
+    "seed_basis": "Synthetic constant for public tests; unrelated to campaign seed"
+  }
+}
